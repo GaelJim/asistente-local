@@ -1,0 +1,16 @@
+# Entorno de Python (se recrea con: pip install -r requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Configuración personal (la plantilla es .env.example)
+.env
+
+# Registro de la app: puede contener lo que se platicó con el asistente
+asistente.log
+
+# Modelos de voz: kokoro-v1.0.onnx pesa 310 MB (GitHub no acepta más de 100 MB). Ver README.
+kokoro/
+
+# Respaldos
+*.bak

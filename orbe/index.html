@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asistente IA</title>
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+  :root {
+    --fondo: #05060f; --panel: #0b0e1c; --panel-2: #121729; --borde: #1f2640;
+    --fg: #dbe4ff; --tenue: #7c88a8; --acento: #6aa7ff; --acento-fg: #04101f;
+    --local: #6aa7ff; --claude: #ff9e5e; --ok: #30a46c; --peligro: #e5484d; --aviso: #f5b54a;
+    --radio: 14px;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; color: var(--fg); background: var(--fondo);
+    font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+  }
+  button, textarea, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+  /* ── Distribución: orbe a la izquierda, chat a la derecha (arriba/abajo si es angosta) ── */
+  #app { display: grid; grid-template-columns: minmax(280px, 40%) 1fr; height: 100%; }
+  #escena {
+    position: relative; overflow: hidden; border-right: 1px solid var(--borde);
+    background: radial-gradient(ellipse at 50% 45%, #0c1233 0%, var(--fondo) 70%);
+  }
+  #escena canvas { position: absolute; inset: 0; display: block; }
+  #app.solo-orbe { grid-template-columns: 1fr; }
+  #app.solo-orbe #chat { display: none; }
+  #app.solo-orbe #escena { border: 0; }
+  @media (max-width: 820px) {
+    #app { grid-template-columns: 1fr; grid-template-rows: 34vh 1fr; }
+    #escena { border-right: 0; border-bottom: 1px solid var(--borde); }
+    #app:not(.solo-orbe) #estado { bottom: 8px; }
+    #app:not(.solo-orbe) #texto { display: none; }  /* el chat ya muestra el texto */
+  }
+  #estado {
+    position: absolute; left: 0; right: 0; bottom: 56px; text-align: center; pointer-events: none;
+    font-size: 11px; letter-spacing: .32em; text-transform: uppercase; color: var(--tenue); transition: color .6s;
+  }
+  #texto {
+    position: absolute; left: 24px; right: 24px; bottom: 14px; text-align: center; pointer-events: none;
+    font-size: 14px; line-height: 1.45; opacity: 0; transition: opacity .4s;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  #conexion {
+    position: absolute; top: 12px; left: 14px; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--peligro); transition: background .4s;
+  }
+  #conexion.ok { background: var(--ok); }
+
+  /* ── Chat ── */
+  #chat { display: flex; flex-direction: column; min-width: 0; min-height: 0; background: var(--panel); }
+  header {
+    display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--borde);
+    flex-wrap: wrap;
+  }
+  header h1 { font-size: 15px; font-weight: 600; margin: 0; }
+  header .modelo { font-size: 12px; color: var(--tenue); }
+  header .espacio { flex: 1; }
+  .segmentos { display: inline-flex; background: var(--panel-2); border: 1px solid var(--borde); border-radius: 999px; padding: 2px; }
+  .segmentos button {
+    border: 0; background: transparent; padding: 4px 12px; border-radius: 999px; font-size: 13px; color: var(--tenue);
+  }
+  .segmentos button[aria-pressed="true"] { background: var(--acento); color: var(--acento-fg); font-weight: 600; }
+  .segmentos button:disabled { opacity: .35; cursor: not-allowed; }
+  .icono {
+    border: 1px solid var(--borde); background: var(--panel-2); border-radius: 10px;
+    height: 32px; min-width: 32px; padding: 0 9px; display: inline-flex; align-items: center; gap: 6px; font-size: 13px;
+  }
+  .icono[aria-pressed="true"] { border-color: var(--acento); color: var(--acento); }
+  /* Botón de silencio: aria-pressed="true" = silenciado */
+  #hablar[aria-pressed="false"] { border-color: var(--acento); color: var(--acento); }
+  #hablar[aria-pressed="true"] { border-color: var(--peligro); color: var(--peligro); background: #e5484d1a; }
+  #menu {
+    position: absolute; right: 14px; top: 52px; z-index: 5; width: 280px; padding: 8px;
+    background: var(--panel-2); border: 1px solid var(--borde); border-radius: 12px; box-shadow: 0 12px 40px #0008;
+  }
+  #menu[hidden] { display: none; }
+  #menu button.fila { width: 100%; text-align: left; border: 0; background: transparent; padding: 8px 10px; border-radius: 8px; }
+  #menu button.fila:hover { background: var(--borde); }
+  #menu label { display: block; font-size: 12px; color: var(--tenue); padding: 8px 10px 4px; }
+  #menu select { width: 100%; background: var(--panel); border: 1px solid var(--borde); border-radius: 8px; padding: 6px; }
+
+  #mensajes { flex: 1; overflow-y: auto; padding: 16px 16px 8px; display: flex; flex-direction: column; gap: 10px; }
+  .msg { max-width: 86%; padding: 9px 13px; border-radius: var(--radio); overflow-wrap: anywhere; }
+  .msg.usuario { align-self: flex-end; background: var(--acento); color: var(--acento-fg); border-bottom-right-radius: 4px; white-space: pre-wrap; }
+  .msg.asistente { align-self: flex-start; background: var(--panel-2); border: 1px solid var(--borde); border-bottom-left-radius: 4px; }
+  .msg .quien { font-size: 11px; font-weight: 600; letter-spacing: .04em; margin-bottom: 2px; }
+  .msg .quien.local { color: var(--local); }
+  .msg .quien.claude { color: var(--claude); }
+  .msg .cuerpo > :first-child { margin-top: 0; }
+  .msg .cuerpo > :last-child { margin-bottom: 0; }
+  .msg .cuerpo p { margin: .4em 0; }
+  .msg .cuerpo ul, .msg .cuerpo ol { margin: .4em 0; padding-left: 1.3em; }
+  .msg .cuerpo h1, .msg .cuerpo h2, .msg .cuerpo h3 { font-size: 1em; margin: .7em 0 .3em; }
+  .msg .cuerpo table { border-collapse: collapse; margin: .5em 0; font-size: 13px; display: block; overflow-x: auto; }
+  .msg .cuerpo th, .msg .cuerpo td { border: 1px solid var(--borde); padding: 4px 8px; text-align: left; }
+  .msg .cuerpo code { background: #0006; padding: 1px 5px; border-radius: 5px; font-size: 13px; }
+  .msg .cuerpo pre { background: #0007; padding: 10px; border-radius: 8px; overflow-x: auto; }
+  .msg .cuerpo pre code { background: none; padding: 0; }
+  .msg .cuerpo a { color: var(--acento); }
+  .acuse {
+    align-self: flex-start; font-size: 13px; font-style: italic; color: var(--tenue);
+    padding: 3px 12px; border-left: 2px solid var(--acento); margin-left: 2px;
+  }
+  .actividad { align-self: center; font-size: 12px; color: var(--tenue); font-family: Consolas, monospace; max-width: 95%; overflow-wrap: anywhere; }
+
+  .permiso {
+    align-self: stretch; border: 1px solid var(--aviso); background: #f5b54a14; border-radius: var(--radio); padding: 10px 12px;
+  }
+  .permiso .titulo { font-size: 12px; font-weight: 600; color: var(--aviso); margin-bottom: 4px; }
+  .permiso pre { margin: 0 0 10px; white-space: pre-wrap; font: 13px/1.45 Consolas, monospace; max-height: 220px; overflow: auto; }
+  .permiso .botones { display: flex; gap: 8px; }
+  .permiso button { border-radius: 9px; padding: 6px 16px; border: 1px solid var(--borde); background: var(--panel-2); }
+  .permiso button.si { background: var(--aviso); color: #1d1300; border-color: var(--aviso); font-weight: 600; }
+  .permiso.resuelto { border-color: var(--borde); background: transparent; }
+  .permiso .resultado { font-size: 13px; font-weight: 600; }
+  .permiso .resultado.si { color: var(--ok); }
+  .permiso .resultado.no { color: var(--peligro); }
+
+  .pensando { align-self: flex-start; color: var(--tenue); font-size: 13px; }
+  .pensando i { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: currentColor; margin-left: 3px; animation: punto 1.2s infinite; }
+  .pensando i:nth-child(2) { animation-delay: .2s; } .pensando i:nth-child(3) { animation-delay: .4s; }
+  @keyframes punto { 0%, 80%, 100% { opacity: .2; } 40% { opacity: 1; } }
+
+  #vacio { margin: auto; text-align: center; color: var(--tenue); max-width: 420px; }
+  #vacio h2 { color: var(--fg); font-size: 18px; font-weight: 600; margin: 0 0 6px; }
+  #sugerencias { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 14px; }
+  #sugerencias button { border: 1px solid var(--borde); background: var(--panel-2); border-radius: 999px; padding: 6px 12px; font-size: 13px; }
+  #sugerencias button:hover { border-color: var(--acento); }
+
+  form { display: flex; gap: 8px; align-items: flex-end; padding: 10px 14px 14px; border-top: 1px solid var(--borde); }
+  textarea {
+    flex: 1; resize: none; max-height: 160px; min-height: 42px; padding: 10px 12px; border-radius: 12px;
+    background: var(--panel-2); border: 1px solid var(--borde); overflow-y: hidden;
+  }
+  textarea:focus { border-color: var(--acento); outline: none; }
+  form .icono { height: 42px; min-width: 42px; justify-content: center; border-radius: 12px; font-size: 18px; }
+  #enviar { background: var(--acento); color: var(--acento-fg); border-color: var(--acento); }
+  #enviar:disabled, #microfono:disabled { opacity: .4; cursor: not-allowed; }
+  #microfono.grabando { background: var(--peligro); border-color: var(--peligro); color: #fff; animation: latir 1.2s infinite; }
+  #microfono.cargando { opacity: .6; cursor: progress; }
+  @keyframes latir { 50% { box-shadow: 0 0 0 6px #e5484d33; } }
+  .ayuda-teclas { font-size: 11px; color: var(--tenue); padding: 0 14px 8px; margin-top: -8px; }
+  @media (prefers-reduced-motion: reduce) { #microfono.grabando, .pensando i { animation: none; } }
+</style>
+<script src="./vendor/marked.min.js"></script>
+<script src="./vendor/purify.min.js"></script>
+<script type="importmap">
+  { "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<div id="app" class="solo-orbe">
+  <section id="escena" aria-label="Orbe del asistente">
+    <div id="conexion" title="Conexión con el asistente"></div>
+    <div id="estado">En espera</div>
+    <div id="texto"></div>
+  </section>
+
+  <section id="chat" aria-label="Conversación">
+    <header>
+      <h1>Asistente</h1>
+      <span class="modelo" id="modelo"></span>
+      <span class="espacio"></span>
+      <div class="segmentos" role="group" aria-label="Quién responde">
+        <button data-modo="auto" title="El modelo local responde y pasa lo difícil a Claude">Auto</button>
+        <button data-modo="local" title="Solo el modelo local: nada sale de tu computadora">Local</button>
+        <button data-modo="claude" title="Todo lo responde Claude">Claude</button>
+      </div>
+      <button class="icono" id="hablar" aria-pressed="false" title="Silenciar la voz del asistente">🔊 <span>Voz</span></button>
+      <button class="icono" id="mas" aria-haspopup="true" aria-expanded="false" title="Más opciones">⋯</button>
+      <div id="menu" hidden>
+        <button class="fila" id="nuevo">🧹 Nueva conversación</button>
+        <label for="lista-microfonos">Micrófono</label>
+        <select id="lista-microfonos"></select>
+      </div>
+    </header>
+
+    <div id="mensajes" aria-live="polite">
+      <div id="vacio">
+        <h2 id="saludo">¿En qué te ayudo?</h2>
+        Escribe, o presiona 🎙️ para hablar. Empieza con <b>!</b> para mandarlo directo a Claude.
+        <div id="sugerencias">
+          <button>¿Qué me toca ahorita?</button>
+          <button>¿Qué tengo mañana?</button>
+          <button>¿Cuáles son mis notas más recientes?</button>
+          <button>!Analiza mi semana y dime qué mejorar</button>
+        </div>
+      </div>
+    </div>
+
+    <form id="entrada">
+      <textarea id="caja" rows="1" placeholder="Escribe un mensaje…" aria-label="Mensaje"></textarea>
+      <button type="button" class="icono" id="microfono" title="Hablar (clic para empezar y para terminar)">🎙️</button>
+      <button type="submit" class="icono" id="enviar" title="Enviar">➤</button>
+    </form>
+    <div class="ayuda-teclas">Enter para enviar · Shift+Enter para nueva línea</div>
+  </section>
+</div>
+
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+// ── Estados que manda el asistente ──────────────────────────────────────────
+// vel: velocidad del "pensamiento"; amp: deformación en reposo; giro: rotación.
+const ESTADOS = {
+  reposo:     { a: [0.25, 0.55, 1.00], b: [0.55, 0.30, 1.00], vel: 0.25, amp: 0.07, giro: 0.08, txt: 'En espera' },
+  escuchando: { a: [0.10, 0.95, 0.75], b: [0.20, 0.60, 1.00], vel: 0.55, amp: 0.09, giro: 0.15, txt: 'Escuchando' },
+  pensando:   { a: [0.70, 0.35, 1.00], b: [1.00, 0.30, 0.70], vel: 1.50, amp: 0.17, giro: 0.70, txt: 'Pensando' },
+  nube:       { a: [1.00, 0.62, 0.30], b: [1.00, 0.35, 0.50], vel: 1.30, amp: 0.17, giro: 0.55, txt: 'Consultando a Claude' },
+  hablando:   { a: [0.35, 0.85, 1.00], b: [0.75, 0.50, 1.00], vel: 0.80, amp: 0.09, giro: 0.20, txt: 'Hablando' },
+};
+
+// ── Escena ──────────────────────────────────────────────────────────────────
+const contenedor = document.getElementById('escena');
+const ancho = () => Math.max(1, contenedor.clientWidth), alto = () => Math.max(1, contenedor.clientHeight);
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(ancho(), alto());
+renderer.setClearColor(0x000000, 0);
+contenedor.prepend(renderer.domElement);
+
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(45, ancho() / alto(), 0.1, 50);
+camera.position.z = 4.4;
+
+const cerebro = new THREE.Group();
+scene.add(cerebro);
+
+const U = {
+  uFase:   { value: 0 },
+  uAmp:    { value: 0.07 },
+  uNivel:  { value: 0 },
+  uColorA: { value: new THREE.Color(...ESTADOS.reposo.a) },
+  uColorB: { value: new THREE.Color(...ESTADOS.reposo.b) },
+  uPixel:  { value: renderer.getPixelRatio() },
+};
+
+// Ruido simplex 3D (Ashima Arts / Stefan Gustavson, licencia MIT).
+const RUIDO = /* glsl */`
+vec3 mod289(vec3 x){return x-floor(x*(1.0/289.0))*289.0;}
+vec4 mod289(vec4 x){return x-floor(x*(1.0/289.0))*289.0;}
+vec4 permute(vec4 x){return mod289(((x*34.0)+10.0)*x);}
+vec4 taylorInvSqrt(vec4 r){return 1.79284291400159-0.85373472095314*r;}
+float snoise(vec3 v){
+  const vec2 C=vec2(1.0/6.0,1.0/3.0); const vec4 D=vec4(0.0,0.5,1.0,2.0);
+  vec3 i=floor(v+dot(v,C.yyy)); vec3 x0=v-i+dot(i,C.xxx);
+  vec3 g=step(x0.yzx,x0.xyz); vec3 l=1.0-g; vec3 i1=min(g.xyz,l.zxy); vec3 i2=max(g.xyz,l.zxy);
+  vec3 x1=x0-i1+C.xxx; vec3 x2=x0-i2+C.yyy; vec3 x3=x0-D.yyy;
+  i=mod289(i);
+  vec4 p=permute(permute(permute(i.z+vec4(0.0,i1.z,i2.z,1.0))+i.y+vec4(0.0,i1.y,i2.y,1.0))+i.x+vec4(0.0,i1.x,i2.x,1.0));
+  float n_=0.142857142857; vec3 ns=n_*D.wyz-D.xzx;
+  vec4 j=p-49.0*floor(p*ns.z*ns.z); vec4 x_=floor(j*ns.z); vec4 y_=floor(j-7.0*x_);
+  vec4 x=x_*ns.x+ns.yyyy; vec4 y=y_*ns.x+ns.yyyy; vec4 h=1.0-abs(x)-abs(y);
+  vec4 b0=vec4(x.xy,y.xy); vec4 b1=vec4(x.zw,y.zw);
+  vec4 s0=floor(b0)*2.0+1.0; vec4 s1=floor(b1)*2.0+1.0; vec4 sh=-step(h,vec4(0.0));
+  vec4 a0=b0.xzyw+s0.xzyw*sh.xxyy; vec4 a1=b1.xzyw+s1.xzyw*sh.zzww;
+  vec3 p0=vec3(a0.xy,h.x); vec3 p1=vec3(a0.zw,h.y); vec3 p2=vec3(a1.xy,h.z); vec3 p3=vec3(a1.zw,h.w);
+  vec4 norm=taylorInvSqrt(vec4(dot(p0,p0),dot(p1,p1),dot(p2,p2),dot(p3,p3)));
+  p0*=norm.x; p1*=norm.y; p2*=norm.z; p3*=norm.w;
+  vec4 m=max(0.5-vec4(dot(x0,x0),dot(x1,x1),dot(x2,x2),dot(x3,x3)),0.0); m=m*m;
+  return 105.0*dot(m*m,vec4(dot(p0,x0),dot(p1,x1),dot(p2,x2),dot(p3,x3)));
+}`;
+
+// Deformación compartida: puntos y sinapsis se mueven sobre la misma superficie.
+const DEFORMAR = /* glsl */`
+uniform float uFase, uAmp, uNivel, uPixel;
+varying float vDesp; varying vec3 vNormal; varying vec3 vVista;
+${RUIDO}
+vec3 deformar(vec3 p){
+  vec3 n = normalize(p);
+  float d = snoise(n*1.5 + vec3(uFase*0.55)) * (uAmp + uNivel*0.32)
+          + snoise(n*4.2 - vec3(uFase*1.10)) * (0.025 + uNivel*0.11);
+  vDesp = d;
+  return p + n*d;
+}
+void calcular(vec3 p, out vec4 mv){
+  mv = modelViewMatrix * vec4(deformar(p), 1.0);
+  vNormal = normalize(normalMatrix * normalize(p));
+  vVista = normalize(-mv.xyz);
+}`;
+
+// Esfera de Fibonacci: puntos repartidos de forma uniforme.
+function fibonacci(n, r = 1) {
+  const pos = new Float32Array(n * 3), dorado = Math.PI * (3 - Math.sqrt(5));
+  for (let i = 0; i < n; i++) {
+    const y = 1 - (i / (n - 1)) * 2, rad = Math.sqrt(1 - y * y), t = dorado * i;
+    pos.set([Math.cos(t) * rad * r, y * r, Math.sin(t) * rad * r], i * 3);
+  }
+  return pos;
+}
+
+// 1) Neuronas: miles de puntos sobre la superficie.
+{
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(fibonacci(7000), 3));
+  const m = new THREE.ShaderMaterial({
+    uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: DEFORMAR + `
+      void main(){
+        vec4 mv; calcular(position, mv);
+        gl_Position = projectionMatrix * mv;
+        gl_PointSize = (1.8 + uNivel*2.6) * (3.2 / -mv.z) * uPixel;
+      }`,
+    fragmentShader: `
+      uniform vec3 uColorA, uColorB; uniform float uNivel;
+      varying float vDesp; varying vec3 vNormal; varying vec3 vVista;
+      void main(){
+        float r = length(gl_PointCoord - 0.5); if (r > 0.5) discard;
+        float borde = pow(clamp(1.0 - abs(dot(vNormal, vVista)), 0.0, 1.0), 2.0);
+        vec3 c = mix(uColorA, uColorB, clamp(vDesp*5.0 + 0.5, 0.0, 1.0));
+        gl_FragColor = vec4(c * (0.45 + borde*0.6 + uNivel*0.3), (1.0 - smoothstep(0.0, 0.5, r)) * (0.14 + borde*0.5));
+      }`,
+  });
+  cerebro.add(new THREE.Points(g, m));
+}
+
+// 2) Sinapsis: conexiones entre neuronas cercanas que se encienden y apagan.
+{
+  const nodos = fibonacci(420), seg = [], azar = [];
+  for (let i = 0; i < 420; i++) for (let j = i + 1; j < 420; j++) {
+    const dx = nodos[i*3]-nodos[j*3], dy = nodos[i*3+1]-nodos[j*3+1], dz = nodos[i*3+2]-nodos[j*3+2];
+    if (dx*dx + dy*dy + dz*dz < 0.105) {
+      seg.push(nodos[i*3], nodos[i*3+1], nodos[i*3+2], nodos[j*3], nodos[j*3+1], nodos[j*3+2]);
+      const r = Math.random(); azar.push(r, r);
+    }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(seg, 3));
+  g.setAttribute('aAzar', new THREE.Float32BufferAttribute(azar, 1));
+  const m = new THREE.ShaderMaterial({
+    uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: DEFORMAR + `
+      attribute float aAzar; varying float vAzar;
+      void main(){ vec4 mv; calcular(position, mv); vAzar = aAzar; gl_Position = projectionMatrix * mv; }`,
+    fragmentShader: `
+      uniform vec3 uColorA, uColorB; uniform float uFase, uNivel;
+      varying float vAzar; varying float vDesp; varying vec3 vNormal; varying vec3 vVista;
+      void main(){
+        float chispa = pow(max(0.0, sin(uFase*3.0 + vAzar*40.0)), 6.0);
+        float borde = pow(clamp(1.0 - abs(dot(vNormal, vVista)), 0.0, 1.0), 1.5);
+        vec3 c = mix(uColorB, uColorA, vAzar);
+        gl_FragColor = vec4(c, (0.015 + chispa*(0.35 + uNivel*0.5)) * (0.3 + borde*0.7));
+      }`,
+  });
+  cerebro.add(new THREE.LineSegments(g, m));
+}
+
+// 3) Núcleo: brillo interior que late con la voz.
+const nucleo = new THREE.Mesh(
+  new THREE.SphereGeometry(0.55, 64, 64),
+  new THREE.ShaderMaterial({
+    uniforms: U, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
+    vertexShader: `
+      varying vec3 vNormal; varying vec3 vVista;
+      void main(){
+        vec4 mv = modelViewMatrix * vec4(position, 1.0);
+        vNormal = normalize(normalMatrix * normal); vVista = normalize(-mv.xyz);
+        gl_Position = projectionMatrix * mv;
+      }`,
+    fragmentShader: `
+      uniform vec3 uColorA, uColorB; uniform float uNivel;
+      varying vec3 vNormal; varying vec3 vVista;
+      void main(){
+        float centro = pow(clamp(abs(dot(vNormal, vVista)), 0.0, 1.0), 2.5);
+        vec3 c = mix(uColorB, uColorA, centro);
+        gl_FragColor = vec4(c, centro * (0.10 + uNivel*0.22));
+      }`,
+  }),
+);
+cerebro.add(nucleo);
+
+// 4) Halo de partículas alrededor.
+const halo = (() => {
+  const n = 1400, pos = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const v = new THREE.Vector3().randomDirection().multiplyScalar(1.55 + Math.random() * 0.9);
+    pos.set([v.x, v.y, v.z], i * 3);
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  const p = new THREE.Points(g, new THREE.PointsMaterial({
+    size: 0.012, transparent: true, opacity: 0.5, depthWrite: false,
+    blending: THREE.AdditiveBlending, color: U.uColorA.value.clone(),
+  }));
+  scene.add(p);
+  return p;
+})();
+
+// ── Brillo (bloom) ──────────────────────────────────────────────────────────
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(ancho(), alto()), 0.7, 0.5, 0.12);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
+
+// El panel del orbe cambia de tamaño con la ventana y al mostrar u ocultar el chat.
+new ResizeObserver(() => {
+  const w = ancho(), h = alto();
+  camera.aspect = w / h;
+  // Si el panel es más angosto que alto, aleja la cámara para que el orbe no se corte.
+  camera.position.z = w < h ? 4.4 * Math.min(1.8, h / w) : 4.4;
+  camera.updateProjectionMatrix();
+  renderer.setSize(w, h); composer.setSize(w, h);
+}).observe(contenedor);
+
+// ── Conexión con el asistente ───────────────────────────────────────────────
+let estado = ESTADOS.reposo, nivelObjetivo = 0, ultimoNivel = 0, temporizadorTexto;
+const elEstado = document.getElementById('estado'), elTexto = document.getElementById('texto');
+const elConexion = document.getElementById('conexion');
+
+function ponerEstado(nombre) {
+  estado = ESTADOS[nombre] || ESTADOS.reposo;
+  elEstado.textContent = estado.txt;
+  const [r, g, b] = estado.a;
+  elEstado.style.color = `rgb(${r*200|0},${g*200|0},${b*200|0})`;
+}
+function ponerTexto(t) {
+  clearTimeout(temporizadorTexto);
+  elTexto.textContent = t; elTexto.style.opacity = t ? 0.9 : 0;
+  if (t) temporizadorTexto = setTimeout(() => (elTexto.style.opacity = 0), 12000);
+}
+
+// ── Chat ────────────────────────────────────────────────────────────────────
+// La clave de la sesión viene en el fragmento (#t=…): nunca se manda en la URL al servidor
+// salvo donde hace falta, y una página web ajena no puede conocerla.
+const TOKEN = new URLSearchParams(location.hash.slice(1)).get('t') || '';
+const $ = (id) => document.getElementById(id);
+const elApp = $('app'), elMensajes = $('mensajes'), elVacio = $('vacio'), elCaja = $('caja');
+const elEnviar = $('enviar'), elMicro = $('microfono'), elHablar = $('hablar'), elMenu = $('menu');
+let config = {}, pensando = null;
+
+DOMPurify.addHook('afterSanitizeAttributes', (nodo) => {
+  // Los enlaces se abren en el navegador, no dentro de la ventana del asistente.
+  if (nodo.tagName === 'A') { nodo.setAttribute('target', '_blank'); nodo.setAttribute('rel', 'noopener noreferrer'); }
+});
+const markdown = (t) => DOMPurify.sanitize(marked.parse(t || '', { breaks: true }));
+
+async function api(ruta, datos = {}) {
+  try {
+    const r = await fetch(ruta, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Token': TOKEN },
+                                  body: JSON.stringify(datos) });
+    const j = await r.json();
+    if (j.error) agregarActividad('⚠️ ' + j.error);
+    if (j.mensaje) agregarActividad(j.mensaje);
+    return j;
+  } catch (e) { agregarActividad('⚠️ No hay conexión con el asistente.'); return {}; }
+}
+
+function alFinal() { elMensajes.scrollTop = elMensajes.scrollHeight; }
+function agregar(nodo) {
+  elVacio.hidden = true;
+  elMensajes.insertBefore(nodo, pensando && pensando.parentNode ? pensando : null);
+  alFinal();
+  return nodo;
+}
+function crear(etiqueta, clase, texto) {
+  const n = document.createElement(etiqueta);
+  if (clase) n.className = clase;
+  if (texto != null) n.textContent = texto;
+  return n;
+}
+function agregarActividad(texto) { agregar(crear('div', 'actividad', texto)); }
+
+function agregarMensaje(m) {
+  if (m.rol === 'usuario') return agregar(crear('div', 'msg usuario', m.texto));
+  const n = crear('div', 'msg asistente');
+  const quien = m.origen === 'claude' ? 'Claude' : 'Local';
+  n.append(crear('div', 'quien ' + (m.origen || 'local'), quien));
+  const cuerpo = crear('div', 'cuerpo');
+  cuerpo.innerHTML = markdown(m.texto);
+  n.append(cuerpo);
+  agregar(n);
+}
+
+const permisos = new Map();
+function agregarPermiso(p) {
+  const n = crear('div', 'permiso');
+  n.append(crear('div', 'titulo', '⚠️ Permiso'), crear('pre', '', p.texto));
+  const botones = crear('div', 'botones');
+  const si = crear('button', 'si', 'Permitir'), no = crear('button', 'no', 'Negar');
+  si.onclick = () => responderPermiso(p.id, true);
+  no.onclick = () => responderPermiso(p.id, false);
+  botones.append(si, no);
+  n.append(botones);
+  permisos.set(p.id, n);
+  agregar(n);
+  if (p.resuelto !== null && p.resuelto !== undefined) resolverPermiso(p.id, p.resuelto);
+  else si.focus();
+}
+function responderPermiso(id, permitir) {
+  const n = permisos.get(id);
+  if (n) n.querySelectorAll('button').forEach((b) => (b.disabled = true));
+  api('/api/permiso', { id, permitir });
+}
+function resolverPermiso(id, permitido) {
+  const n = permisos.get(id);
+  if (!n) return;
+  n.classList.add('resuelto');
+  const b = n.querySelector('.botones');
+  if (b) b.replaceWith(crear('div', 'resultado ' + (permitido ? 'si' : 'no'), permitido ? '✓ Permitido' : '✗ Negado'));
+}
+
+function mostrarPensando(si) {
+  if (si && !pensando) {
+    pensando = crear('div', 'pensando');
+    pensando.append(crear('span', 'txt', 'Pensando'), crear('i'), crear('i'), crear('i'));
+    elMensajes.append(pensando); alFinal();
+  } else if (!si && pensando) { pensando.remove(); pensando = null; }
+}
+
+function aplicarConfig(c) {
+  config = c;
+  elApp.classList.toggle('solo-orbe', !c.app);
+  $('modelo').textContent = c.modelo ? `· ${c.modelo}` : '';
+  document.querySelectorAll('.segmentos button').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.modo === c.modo));
+    b.disabled = b.dataset.modo !== 'local' && !c.claude;
+  });
+  // El botón es "Silenciar": presionado = silenciado.
+  elHablar.setAttribute('aria-pressed', String(!c.hablar));
+  elHablar.innerHTML = c.hablar ? '🔊 <span>Voz</span>' : '🔇 <span>Silencio</span>';
+  elHablar.title = c.hablar ? 'Silenciar la voz del asistente (la corta si está hablando)' : 'Volver a activar la voz';
+  if (c.nombre) $('saludo').textContent = `¿En qué te ayudo, ${c.nombre}?`;
+  elEnviar.disabled = !!c.ocupado;
+  elMicro.disabled = !!c.ocupado && !c.grabando;
+  // Mientras habla no está "ocupado": escribir o tocar 🎙️ lo interrumpe.
+  elCaja.placeholder = c.hablando ? 'Escribe o toca 🎙️ para interrumpir…' : 'Escribe un mensaje…';
+  elMicro.classList.toggle('grabando', !!c.grabando);
+  elMicro.classList.toggle('cargando', !!c.cargando_voz);
+  elMicro.title = c.cargando_voz ? 'Cargando la voz…' : c.grabando ? 'Terminar y enviar' : 'Hablar (clic para empezar y para terminar)';
+  mostrarPensando(!!c.ocupado && !c.grabando);
+}
+
+function conectar() {
+  const eventos = new EventSource('/eventos?t=' + encodeURIComponent(TOKEN));
+  eventos.onopen = () => elConexion.classList.add('ok');
+  eventos.onerror = () => elConexion.classList.remove('ok');
+  eventos.onmessage = (e) => {
+    const m = JSON.parse(e.data);
+    if (m.estado) {
+      ponerEstado(m.estado);
+      if (pensando) pensando.querySelector('.txt').textContent =
+        m.estado === 'nube' ? 'Consultando a Claude' : m.estado === 'hablando' ? 'Hablando' : 'Pensando';
+    }
+    if ('nivel' in m) { nivelObjetivo = m.nivel; ultimoNivel = performance.now(); }
+    if ('texto' in m && !m.tipo) ponerTexto(m.texto);
+    switch (m.tipo) {
+      case 'config': aplicarConfig(m); break;
+      case 'mensaje': agregarMensaje(m); break;
+      case 'actividad': agregarActividad(m.texto); break;
+      case 'acuse': agregar(crear('div', 'acuse', m.texto)); break;
+      case 'permiso': agregarPermiso(m); break;
+      case 'permiso_fin': resolverPermiso(m.id, m.permitido); break;
+      case 'limpiar':
+        elMensajes.querySelectorAll('.msg, .actividad, .permiso, .acuse').forEach((n) => n.remove());
+        permisos.clear(); elVacio.hidden = false; break;
+    }
+  };
+  // Al reconectar, el servidor repite la conversación: se limpia antes para no duplicarla.
+  eventos.addEventListener('open', () => {
+    elMensajes.querySelectorAll('.msg, .actividad, .permiso, .acuse').forEach((n) => n.remove());
+    permisos.clear();
+  });
+}
+conectar();
+
+// ── Controles ──
+function enviar(texto) {
+  texto = (texto ?? elCaja.value).trim();
+  if (!texto || config.ocupado) return;
+  elCaja.value = ''; ajustarCaja();
+  api('/api/mensaje', { texto });
+}
+function ajustarCaja() {
+  elCaja.style.height = 'auto';
+  elCaja.style.height = Math.min(elCaja.scrollHeight + 2, 160) + 'px';
+  elCaja.style.overflowY = elCaja.scrollHeight > 160 ? 'auto' : 'hidden';  // barra solo si no cabe
+}
+$('entrada').onsubmit = (e) => { e.preventDefault(); enviar(); };
+elCaja.addEventListener('input', ajustarCaja);
+elCaja.addEventListener('keydown', (e) => {
+  if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); enviar(); }
+});
+$('sugerencias').addEventListener('click', (e) => { if (e.target.tagName === 'BUTTON') enviar(e.target.textContent); });
+document.querySelectorAll('.segmentos button').forEach((b) => (b.onclick = () => api('/api/modo', { modo: b.dataset.modo })));
+elHablar.onclick = () => api('/api/hablar', { valor: !config.hablar });
+elMicro.onclick = () => {
+  if (config.cargando_voz) return;
+  api('/api/voz', { accion: config.grabando ? 'terminar' : 'iniciar' });
+};
+$('nuevo').onclick = () => { cerrarMenu(); api('/api/nuevo'); };
+
+function cerrarMenu() { elMenu.hidden = true; $('mas').setAttribute('aria-expanded', 'false'); }
+$('mas').onclick = async (e) => {
+  e.stopPropagation();
+  if (!elMenu.hidden) return cerrarMenu();
+  elMenu.hidden = false; $('mas').setAttribute('aria-expanded', 'true');
+  const r = await fetch('/api/microfonos?t=' + encodeURIComponent(TOKEN)).then((r) => r.json()).catch(() => ({ lista: [] }));
+  const sel = $('lista-microfonos');
+  sel.replaceChildren(...(r.lista || []).map((nombre) => {
+    const o = crear('option', '', nombre); o.value = nombre;
+    o.selected = r.actual && nombre.toLowerCase().includes(r.actual.toLowerCase());
+    return o;
+  }));
+};
+$('lista-microfonos').onchange = (e) => api('/api/microfono', { nombre: e.target.value });
+document.addEventListener('click', (e) => { if (!elMenu.hidden && !elMenu.contains(e.target)) cerrarMenu(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') cerrarMenu(); });
+elCaja.focus();
+
+// ── Animación ───────────────────────────────────────────────────────────────
+const reloj = new THREE.Clock(), A = new THREE.Color(), B = new THREE.Color();
+renderer.setAnimationLoop(() => {
+  const dt = Math.min(reloj.getDelta(), 0.05), t = reloj.elapsedTime;
+  const suave = (k) => 1 - Math.exp(-dt * k);
+
+  // Si dejan de llegar niveles, el orbe se calma solo.
+  if (performance.now() - ultimoNivel > 250) nivelObjetivo = 0;
+  const nivel = U.uNivel.value += (nivelObjetivo - U.uNivel.value) * suave(nivelObjetivo > U.uNivel.value ? 18 : 6);
+
+  U.uFase.value += dt * (estado.vel + nivel * 1.2);
+  U.uAmp.value += (estado.amp - U.uAmp.value) * suave(3);
+  U.uColorA.value.lerp(A.setRGB(...estado.a), suave(3));
+  U.uColorB.value.lerp(B.setRGB(...estado.b), suave(3));
+
+  cerebro.rotation.y += dt * estado.giro;
+  cerebro.rotation.x = Math.sin(t * 0.3) * 0.18;
+  const latido = 1 + Math.sin(t * 1.6) * 0.012 + nivel * 0.07;
+  cerebro.scale.setScalar(latido);
+  nucleo.scale.setScalar(1 + nivel * 0.35);
+
+  halo.rotation.y -= dt * 0.03; halo.rotation.z += dt * 0.01;
+  halo.material.color.copy(U.uColorA.value);
+  halo.material.opacity = 0.35 + nivel * 0.5;
+
+  bloom.strength = 0.6 + nivel * 0.55;
+  composer.render();
+});
+</script>
+</body>
+</html>

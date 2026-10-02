@@ -1,0 +1,10 @@
+﻿anthropic>=0.116
+ollama>=0.5
+python-dotenv
+send2trash
+faster-whisper
+sounddevice
+numpy
+comtypes
+kokoro-onnx
+mcp>=2
