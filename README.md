@@ -2,7 +2,7 @@
 
 Asistente de IA que opera en tu computadora desde la terminal. Es **híbrido**:
 
-- **Modelo local** (Ollama + `qwen3:8b` en tu RTX 5050): gratis, privado y funciona sin internet.
+- **Modelo local** (Ollama + `qwen3:8b` en una GPU de 8 GB): gratis, privado y funciona sin internet.
 - **Claude** (opcional): el modelo local le pasa las tareas difíciles. Por defecto usa **Claude Code con tu
   suscripción** (sin costo extra, pero comparte tus límites de uso). Si pones una API key, usa la API en su lugar.
   Por Claude Code, Claude lee y busca libremente, y también puede escribir, editar y ejecutar comandos, pero
@@ -28,8 +28,8 @@ local y en el CPU. El modelo está en `kokoro\` (~340 MB). En `.env`:
 `VOZ_KOKORO` = `ef_dora` (mujer), `em_alex` o `em_santa` (hombres), y `VELOCIDAD_VOZ` (1.0 = normal).
 Si no encuentra el modelo, usa la voz de Windows ("Sabina").
 
-**Micrófono:** se elige con `MICROFONO` en `.env` (parte del nombre). El predeterminado de Windows en esta
-laptop ("USB Audio Device") graba solo silencio, por eso está fijado el integrado ("Microphone Array").
+**Micrófono:** se elige con `MICROFONO` en `.env` (parte del nombre). Si el micrófono que Windows
+elige por omisión graba solo silencio, fija otro por nombre (p. ej. `MICROFONO=Microphone Array`).
 `/microfono` los prueba mientras hablas y guarda el que mejor te escucha. Si no te escucha, el asistente
 te avisa en vez de quedarse "pensando".
 Los permisos siempre se dan desde el teclado, también en modo voz.

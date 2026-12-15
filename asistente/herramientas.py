@@ -47,7 +47,7 @@ CARPETAS = _carpetas_reales()
 
 def _ruta(p: str) -> Path:
     ruta = (HOME / Path(os.path.expandvars(os.path.expanduser(p)))).resolve()
-    # "Descargas\x.pdf" o "C:\Users\gaelj\Desktop\x" → la carpeta real de Windows.
+    # "Descargas\x.pdf" o "C:\Users\<usuario>\Desktop\x" → la carpeta real de Windows.
     try:
         partes = ruta.relative_to(HOME).parts
     except ValueError:
@@ -276,7 +276,7 @@ def _s(**props):
 HERRAMIENTAS = {
     "fecha_hora": (fecha_hora, "Fecha y hora actuales.", _s()),
     "listar_carpeta": (listar_carpeta, "Lista el contenido de una carpeta. Rutas relativas parten de la carpeta del usuario.",
-                       _s(ruta=("string", "Carpeta, p. ej. 'Downloads' o 'C:/Users/gaelj/Documents'", False))),
+                       _s(ruta=("string", "Carpeta, p. ej. 'Downloads' o 'Documents/proyectos'", False))),
     "buscar_archivos": (buscar_archivos, "Busca archivos por patrón glob de forma recursiva (máx. 50 resultados).",
                         _s(patron=("string", "Patrón, p. ej. '*.pdf' o '*tarea*'", True),
                            carpeta=("string", "Carpeta donde buscar (por defecto la del usuario)", False))),
